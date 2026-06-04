@@ -4,6 +4,7 @@
 
 ### Remote-configured onboarding & paywalls for iOS. Live on launch, no redeploy.
 
+[![CI](https://github.com/steplark/steplark-ios/actions/workflows/ci.yml/badge.svg)](https://github.com/steplark/steplark-ios/actions/workflows/ci.yml)
 [![Platform](https://img.shields.io/badge/platform-iOS%2015%2B-blue.svg)](https://github.com/steplark/steplark-ios)
 [![Swift](https://img.shields.io/badge/Swift-5.9%2B-orange.svg)](https://swift.org)
 [![SwiftPM](https://img.shields.io/badge/SwiftPM-compatible-brightgreen.svg)](https://swift.org/package-manager)

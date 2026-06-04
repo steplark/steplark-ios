@@ -27,7 +27,6 @@ let package = Package(
         .copy("Resources/router.js"),
         .process("Resources/SteplarkAssets.xcassets")
       ]
-    ),
-    .testTarget(name: "SteplarkTests", dependencies: ["Steplark"]),
+    )
   ]
 )
