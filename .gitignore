@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Xcode / SwiftPM build artifacts
+/.build/
+/.swiftpm/
+xcuserdata/
+*.hmap
+*.dSYM
+*.dSYM.zip
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
